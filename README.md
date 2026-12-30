@@ -33,7 +33,6 @@ Intraday-Research/
 │   └── Date Range EMA.py
 ├── sample_data/
 │   └── Trading_Research_Report.xlsx
-├── screenshots/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
